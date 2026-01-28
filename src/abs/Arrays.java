@@ -1,3 +1,4 @@
+package abs;
 public class Arrays {
     public static void main(String[] args) {
  int [] num= {10,12,23,34,};
@@ -18,7 +19,7 @@ public class Arrays {
 
 
 
-        for
+
 
     }
 }
